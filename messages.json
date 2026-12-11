@@ -1,6 +1,20 @@
 {
   "messages": [
     {
+      "id": "vw412-pet-warning-2026-12-11",
+      "from": "2026-12-11",
+      "until": "2026-12-31",
+      "minApp": "1.0.0",
+      "maxApp": "1.0.3",
+      "important": true,
+      "da": "Vigtigt hvis du bruger Camper til et dyr i bilen: Efter VW-appens opdatering til 4.12 kan Camper 1.0.x fejle ved kalibrering og genstart. Stol ikke på, at Camper holder dit dyr varmt, før en ny version er klar. Tjek altid klimaet i VW-appen selv. Vi arbejder på en rettelse.",
+      "en": "Important if you use Camper for a pet in the car: since the VW app update to 4.12, Camper 1.0.x can fail at calibration and restarts. Don't rely on Camper to keep your pet warm until a new version is ready. Always check the climate in the VW app yourself. A fix is on the way.",
+      "de": "Wichtig, wenn Sie Camper für ein Tier im Auto nutzen: Seit dem Update der VW-App auf 4.12 kann Camper 1.0.x bei Kalibrierung und Neustart scheitern. Verlassen Sie sich nicht darauf, dass Camper Ihr Tier warm hält, bis eine neue Version da ist. Prüfen Sie das Klima immer selbst in der VW-App. Eine Korrektur ist unterwegs.",
+      "fr": "Important si vous utilisez Camper pour un animal dans la voiture : depuis la mise à jour de l'app VW en 4.12, Camper 1.0.x peut échouer à la calibration et aux redémarrages. Ne comptez pas sur Camper pour garder votre animal au chaud avant une nouvelle version. Vérifiez toujours la climatisation dans l'app VW. Une correction arrive.",
+      "es": "Importante si usas Camper para una mascota en el coche: desde la actualización de la app de VW a 4.12, Camper 1.0.x puede fallar en la calibración y los reinicios. No confíes en que Camper mantenga caliente a tu mascota hasta que haya una nueva versión. Comprueba siempre el clima en la app de VW. Estamos preparando una corrección.",
+      "nl": "Belangrijk als je Camper gebruikt voor een huisdier in de auto: sinds de update van de VW-app naar 4.12 kan Camper 1.0.x falen bij kalibratie en herstarts. Vertrouw er niet op dat Camper je dier warm houdt tot er een nieuwe versie is. Controleer de klimaatregeling altijd zelf in de VW-app. Er komt een oplossing."
+    },
+    {
       "id": "update-1.0.3-2026-12-05",
       "from": "2026-12-05",
       "until": "2026-12-05",
